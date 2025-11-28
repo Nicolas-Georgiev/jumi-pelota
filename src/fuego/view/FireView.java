@@ -1,5 +1,6 @@
-package fuego;
+package fuego.view;
 
+import fuego.model.FireModel;
 import javax.swing.JPanel;
 import java.awt.Color;
 import java.awt.Dimension;
@@ -27,7 +28,5 @@ public class FireView extends JPanel {
                 g.fillRect(x, y, 1, 1);
             }
         }
-
-
     }
 }
